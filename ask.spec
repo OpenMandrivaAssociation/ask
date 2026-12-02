@@ -4,7 +4,7 @@
 Summary:	Active Spam Killer
 Name:		ask
 Version:	2.5.3
-Release:	10
+Release:	11
 License:	GPLv2+
 Group:		Networking/Mail
 Url:		https://a-s-k.sourceforge.net/
